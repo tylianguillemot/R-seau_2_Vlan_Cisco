@@ -1,0 +1,12 @@
+BOM:
+    2 computers
+    1 switch
+    1 router
+
+Addressing IP table:
+    PC_0: 192.168.10.1
+    PC_1: 192.168.20.1
+    G0/0.10: 192.168.10.254
+    G0/0.20: 192.168.20.254
+    Gateway for PC_0: 192.168.10.254
+    Gateway for PC_1: 192.168.20.254
